@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "minify": "terser assets/tabby.js -o tabby.min.js && csso assets/tabby.css -o tabby.min.css"
+  },
+  "dependencies": {
+    "csso-cli": "^4.0.2",
+    "terser": "^5.44.1"
+  }
+}

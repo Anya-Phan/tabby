@@ -1,0 +1,240 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    vertical-align: baseline;
+}
+
+:root {
+    --primary-color: #53629e;
+}
+
+html {
+    font-family: "Poppins", sans-serif;
+    color: #000000;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Common css */
+a,
+button {
+    border: none;
+    outline: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+code:not([class*="language-"]) {
+    font-style: normal;
+    padding: 2px 5px;
+    border-radius: 4px;
+    background-color: #e8e8e8;
+    font-family: Consolas, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
+}
+
+textarea,
+table,
+td,
+th,
+code,
+pre,
+samp,
+div,
+p {
+    word-wrap: break-word;
+    -webkit-hyphens: auto;
+    -moz-hyphens: auto;
+    hyphens: auto;
+    -ms-hyphens: auto;
+    -o-hyphens: auto;
+}
+.tabby-lib__container {
+    width: 100%;
+    max-width: 1024px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.tabby-lib--space-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.tabby__backdrop h2 {
+    margin-bottom: 20px;
+}
+/* Header */
+.tabby-lib__header {
+    background-color: #ecf4e8;
+    padding: 20px 0;
+}
+
+.tabby-lib__logo {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.tabby-lib__logo img {
+    width: 60px;
+    height: auto;
+}
+.tabby-lib__logo p {
+    color: var(--primary-color);
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.tabby-lib__menu {
+    display: flex;
+    gap: 10px;
+}
+.tabby-lib__menu-link {
+    display: block;
+    padding: 10px;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.tabby-lib__menu-item.active .tabby-lib__menu-link {
+    border-bottom: 1px solid var(--primary-color);
+}
+
+.tabby-lib__section {
+    margin: 80px 0;
+}
+
+.tabby-lib__title {
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--primary-color);
+    margin: 40px 0;
+}
+
+.tabby-lib__subtitle {
+    font-size: 24px;
+    font-weight: 500;
+    margin: 30px 0;
+}
+.tabby-lib__text {
+    margin: 20px 0;
+}
+
+.tabby-lib__text a {
+    color: var(--primary-color);
+}
+
+.tabby-lib__btn {
+    border-radius: 50px;
+    background-color: transparent;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--primary-color);
+    padding: 10px 20px;
+    border: 1px solid var(--primary-color);
+    margin-right: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.tabby-lib__blquote {
+    width: max-content;
+    margin: 15px 0;
+    padding: 10px;
+    border-left: 2px solid var(--primary-color);
+    font-style: italic;
+    background-color: #9da8d71f;
+    font-size: 12px;
+}
+
+table {
+    width: 100%;
+}
+
+.tabby-lib__table thead {
+    color: #fff;
+    font-weight: 500;
+}
+
+
+.tabby-lib__table tr {
+    height: 48px;
+    text-align: left;
+}
+
+.tabby-lib__table tr:nth-child(2n){
+background-color: #5a679b0f;
+}
+
+.tabby-lib__table tr > * {
+    vertical-align: middle;
+    height: auto;
+    padding: 10px;
+}
+
+.tabby-lib__table tr > td:first-child {
+    white-space: nowrap;
+}
+
+.tabby-lib__table th {
+    background: var(--primary-color);
+}
+
+.tabby__section--params td:nth-child(1) {
+    color: #a613d3;
+}
+.tabby__section--params td:nth-child(2) {
+    color: #55a31d;
+}
+
+.tabby__section--params td:nth-child(3) {
+    color: #107ce8;
+}
+
+.tabby-lib__input {
+    padding: 10px;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    font-size: 14px;
+    color: inherit;
+    margin-top: 20px;
+    outline: none;
+}
+
+
+@media (max-width: 992px) {
+    .tabby-lib__nav {
+        display: none;
+    }
+
+    .tabby-lib--space-between {
+        justify-content: center;
+    }
+
+    .tabby__section--params .tabby-lib__table thead {
+        display: none;
+    }
+
+    .tabby__section--params .tabby-lib__table tr {
+        display: grid;
+        grid-template-columns: auto auto 1fr;
+        grid-template-rows: auto auto;
+        height: auto;
+        margin-top: 10px;
+        border: 1px solid var(--primary-color);
+    }
+
+    .tabby__section--params .tabby-lib__table td:nth-child(4) {
+        grid-column: 1 / span 3;
+    }
+}

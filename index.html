@@ -1,11 +1,327 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tabby</title>
+    <title>Tabby - A Library of Tabs</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assets/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/assets/favicon/site.webmanifest" />
+
+    <!-- Highlight Code Css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/themes/prism-okaidia.min.css">
+
+    <!-- Tabby CSS -->
+    <link rel="stylesheet" href="./assets/tabby.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
-    
+    <!-- Header -->
+    <header class="tabby-lib__header">
+        <div class="tabby-lib__container">
+            <div class="tabby-lib--space-between">
+                <div class="tabby-lib__logo">
+                    <img src="./assets/images/tabby-icon.png" alt="">
+                    <p>Tabby.js</p>
+                </div>
+                <nav class="tabby-lib__nav">
+                    <ul class="tabby-lib__menu">
+                        <li class="tabby-lib__menu-item active"><a href="#demo" class="tabby-lib__menu-link">Demo</a>
+                        </li>
+                        <li class="tabby-lib__menu-item"><a href="#install" class="tabby-lib__menu-link">Install</a>
+                        </li>
+                        <li class="tabby-lib__menu-item"><a href="#usage" class="tabby-lib__menu-link">Usage</a>
+                        </li>
+                        <li class="tabby-lib__menu-item"><a href="#params" class="tabby-lib__menu-link">Parameters</a>
+                        </li>
+                        <li class="tabby-lib__menu-item"><a href="#methods" class="tabby-lib__menu-link">Methods</a>
+                        </li>
+
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="tabby-lib__main">
+        <section id="intro" class="tabby-lib__section tabby__section--intro">
+            <div class="tabby-lib__container">
+                <h2 class="tabby-lib__title">🪶Overview</h2>
+                <p class="tabby-lib__text">
+                    Tabby is a lightweight JavaScript library for creating elegant tabs.
+                    Easily display dialogs, alerts, or custom content without complex setup. (Source code available on
+                    <a target="_blank" href="https://github.com/Anya-Phan/tabby">GitHub</a>)
+                </p>
+            </div>
+        </section>
+
+        <section id="demo" class="tabby-lib__section tabby__section--demo">
+            <div class="tabby-lib__container">
+                <h2 class="tabby-lib__title">💡Demo</h2>
+                <div class="tabby__wrapper">
+                    <ul id="tabs" class="tabby__tabs">
+                        <li>
+                            <a href="#tab1">Tab 1</a>
+                        </li>
+                        <li>
+                            <a href="#tab2">Tab 2</a>
+                        </li>
+                        <li>
+                            <a href="#tab3">Tab 3</a>
+                        </li>
+                    </ul>
+                    <div class="tabby__line smooth-line"></div>
+                </div>
+
+                <div id="tab1" class="tabby__panel">Tab 1 Content</div>
+                <div id="tab2" class="tabby__panel">Tab 2 Content</div>
+                <div id="tab3" class="tabby__panel">Tab 3 Content</div>
+
+                <div class="tabby__wrapper">
+                    <ul id="tabs2" class="tabby__tabs">
+                        <li>
+                            <a href="#tabA">Tab 1</a>
+                        </li>
+                        <li>
+                            <a href="#tabB">Tab 2</a>
+                        </li>
+                        <li>
+                            <a href="#tabC">Tab 3</a>
+                        </li>
+                    </ul>
+                    <div class="tabby__line"></div>
+                </div>
+
+                <div id="tabA" class="tabby__panel">Tab 1 Content</div>
+                <div id="tabB" class="tabby__panel">Tab 2 Content</div>
+                <div id="tabC" class="tabby__panel">Tab 3 Content</div>
+
+            </div>
+        </section>
+
+        <section id="install" class="tabby-lib__section tabby__section--install">
+            <div class="tabby-lib__container">
+                <h2 class="tabby-lib__title">Getting Started</h2>
+                <h3 class="tabby-lib__subtitle">ZIP</h3>
+                <p class="tabby-lib__text">
+                    If you prefer not to use npm or CDN links, you can manually install tabby by downloading the
+                    library files directly. This option is ideal when you want full control over the source files, or if
+                    your project doesn’t
+                    rely on a build system.
+                </p>
+                <p class="tabby-lib__text">
+                    Get the most recent version of tabby from the official repository or website:
+                    👉 <a href="https://github.com/Anya-Phan/tabby/archive/refs/heads/main.zip"> Download
+                        tabby.zip</a>
+                </p>
+                <p class="tabby-lib__text">
+                    After downloading, unzip the archive into your project’s directory.
+                    See a folder structure similar to this:
+                </p>
+                <pre>
+<code class="language-cpp">/your-project/
+├── index.html
+├── js/
+│   └── tabby.min.js
+└── css/
+    └── tabby.min.css
+</code></pre>
+                <p class="tabby-lib__text">
+                    Add the JavaScript and CSS files to your HTML so that the library can be loaded on page load:
+                </p>
+                <pre>
+<code class="language-markup">&lt;head&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;./css/tabby.min.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    .
+    .
+    .
+    &lt;script src=&quot;./js/tabby.min.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+</code></pre>
+
+                <h3 class="tabby-lib__subtitle">Via CDN</h3>
+                <p class="tabby-lib__text">
+                    If you don’t want to download or install anything locally, you can use tabby directly from a CDN.
+                    This is the fastest and easiest way to get started — just copy and paste a few lines into your HTML
+                    file.
+                </p>
+                <p class="tabby-lib__text">
+                    Add the stylesheet link inside your <code>&lt;head&gt;</code> tag:
+                </p>
+                <pre><code class="language-markup">&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/gh/anya-phan/tabby@v1.0.0/tabby.min.css&quot;&gt;
+</code></pre>
+                <p class="tabby-lib__text">
+                    And add the script at the bottom of your <code>&lt;body&gt;</code> tag:
+                </p>
+                <pre><code class="language-markup">&lt;script src=&quot;https://cdn.jsdelivr.net/gh/anya-phan/tabby@v1.0.0/tabby.min.js&quot;&gt;&lt;/script&gt;
+</code></pre>
+
+            </div>
+        </section>
+
+        <section id="usage" class="tabby-lib__section tabby__section--usage">
+            <div class="tabby-lib__container">
+                <h2 class="tabby-lib__title">Initialization</h2>
+                <p class="tabby-lib__text">
+
+                </p>
+                <pre>
+<code class="language-js">// Initialize a new tab list
+const tabs = new Tabby('#tabs', {
+    remember: true
+})
+</code></pre>
+
+                <p class="tabby-lib__text">
+
+                </p>
+                <pre>
+<code class="language-markup"> &lt;ul id=&quot;tabs&quot;&gt;
+    &lt;li&gt;
+        &lt;a href=&quot;#tab1&quot;&gt;Tab 1&lt;/a&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+        &lt;a href=&quot;#tab2&quot;&gt;Tab 2&lt;/a&gt;
+    &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;div id=&quot;tab1&quot;&gt;Tab 1 Content&lt;/div&gt;
+&lt;div id=&quot;tab2&quot;&gt;Tab 2 Content&lt;/div&gt;</code></pre>
+            </div>
+        </section>
+        <section id="params" class="tabby-lib__section tabby__section--params">
+            <div class="tabby-lib__container">
+                <h2 class="tabby-lib__title">Parameters</h2>
+                <table class="tabby-lib__table">
+                    <thead>
+                        <tr>
+                            <th>Parameter</th>
+                            <th>Type</th>
+                            <th>Default</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                        <tr>
+                            <td><code>remember</code></td>
+                            <td><code>boolean</code></td>
+                            <td><code>false</code></td>
+                            <td>Set to <code>true</code> if you want to remember tab when browser reloads page</td>
+                        </tr>
+                        <tr>
+                            <td><code>activeClass</code></td>
+                            <td><code>string</code></td>
+                            <td><code>"tabby--active"</code></td>
+                            <td>Class active tab</td>
+                        </tr>
+                        <tr>
+                            <td><code>onChange</code></td>
+                            <td><code>function</code></td>
+                            <td><code>null</code></td>
+                            <td>Callback function executed when tab changes</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="methods" class="tabby-lib__section tabby__section--methods">
+            <div class="tabby-lib__container">
+                <h2 class="tabby-lib__title">Methods</h2>
+                <table class="tabby-lib__table">
+                    <thead>
+                        <tr>
+                            <th>Method</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>switch(input)</code></td>
+                            <td>Switches to a specific tab <code>input</code> (e.g. <code>'#tab2'</code>)</td>
+                        </tr>
+                        <tr>
+                            <td><code>destroy()</code></td>
+                            <td>Removes all Tabby functionality, restores the original HTML, and unbinds events.
+                            </td>
+                        </tr>
+
+
+                    </tbody>
+                </table>
+
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="tabby-lib__footer">
+        <div class="tabby-lib__container">
+            <p class="tabby-lib__copyright">
+                © 2025 Tabby.js — Lightweight Tab Library
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- Highlight Code JS -->
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-core.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/plugins/autoloader/prism-autoloader.min.js"></script>
+
+    <script src="./assets/tabby.js"></script>
+    <script>
+        const tabs = new Tabby('#tabs', {
+            remember: true,
+            onChange: lineTab,
+        })
+
+        const tabs2 = new Tabby('#tabs2', {
+            remember: false,
+            onChange: lineTab,
+
+        })
+
+        function lineTab(data) {
+
+            const tab = data.tab.closest('li');
+            console.log(tab);
+
+
+            const line = tab.closest('.tabby__wrapper').querySelector('.tabby__line');
+
+            if (line) {
+                const width = tab.offsetWidth;
+
+                line.style.width = width + 'px';
+                line.style.transform = `translateX(${tab.offsetLeft}px)`;
+            }
+
+        }
+
+        lineTab({ tab: tabs._currentTab });
+        lineTab({ tab: tabs2._currentTab });
+    </script>
 </body>
+
 </html>
